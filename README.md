@@ -1,44 +1,4 @@
-# Problem statement
-
-This project compares five classification methods for assigning each observation to one of three classes: GALAXY, STAR, or QSO. Using the same stratified 80:20 train-test split for every model and comparing the test-set results with accuracy, AUC, precision, recall, F1, and Matthews correlation coefficient (MCC).
-
-# Dataset description
-
-The dataset  contains 100,000 observations of space taken by the Sloan Digital Sky Survey (SDSS). Each observation is noted  by 17 feature columns and a class column that  identifies it to be either a star (21594),or galaxy (59445) nor quasar (18961), there are no missing values or duplicate rows, 11 features remain post removal of 6 identifier fields.
-
-I used this dataset because it has three labeled classes and enough observations to compare the five classifiers on the same data. The notebook checks for missing values and exact duplicate rows; neither was found. It removes six identifier fields before training, leaving 11 numeric features. The class counts are GALAXY: 59,445 (59.45%), STAR: 21,594 (21.59%), and QSO: 18,961 (18.96%). The notebook uses a stratified 80:20 train-test split with random state 42.
-
-Dataset source: Stellar Classification Dataset - SDSS17 on Kaggle  
-https://www.kaggle.com/datasets/fedesoriano/stellar-classification-dataset-sdss17
-
-# Github Repository Link
-
-https://github.com/2026ct05162/Machinelearning.git
-
-# Models used:
-
-## Running the notebook
-
-Install the listed packages along with Jupyter, then open the notebook from the models folder its relative path to star_classification.csv works:
-
-```bash
-python -m pip install -r requirements.txt jupyter
-cd models
-jupyter notebook multiclassification.ipynb
-```
-
-The notebook saves one .pkl file for each fitted model. Each saved artifact includes the fitted scaler, feature order, and class mapping as well as the classifier.
-
-The assignment lists five classifiers by name, although one line refers to “6 models.” This comparison includes the five named models. Precision, recall, and F1 are macro-averaged; AUC uses one-vs-rest with macro averaging. MCC is calculated across the three classes.
-
-## Comparison Table:
-
-| ML Model Name | Accuracy | AUC | Precision | Recall | F1 | MCC |
-|---|---:|---:|---:|---:|---:|---:|
-| Logistic Regression | 0.9574 | 0.9884 | 0.9548 | 0.9487 | 0.9510 | 0.9246 |
-| Decision Tree | 0.9698 | 0.9738 | 0.9644 | 0.9660 | 0.9652 | 0.9464 |
-| kNN | 0.9457 | 0.9752 | 0.9476 | 0.9312 | 0.9389 | 0.9031 |
-| Gaussian Naive Bayes | 0.7124 | 0.9280 | 0.7760 | 0.6314 | 0.5922 | 0.4839 |
+ 0.7124 | 0.9280 | 0.7760 | 0.6314 | 0.5922 | 0.4839 |
 | Random Forest | 0.9806 | 0.9957 | 0.9803 | 0.9748 | 0.9774 | 0.9655 |
 
 ![alt text](confusion-matrices.png)
