@@ -29,6 +29,29 @@ https://www.kaggle.com/datasets/fedesoriano/stellar-classification-dataset-sdss1
 
 https://github.com/2026ct05162/Machinelearning.git
 
+```text
+Machinelearning/
+├── models/
+│   ├── decision_tree.pkl
+│   ├── gaussian_naive_bayes.pkl
+│   ├── k_nearest_neighbors.pkl
+│   ├── logistic_regression.pkl
+│   ├── multiclassification.ipynb
+│   └── random_forest.pkl
+├── .gitignore
+├── README.md
+├── confusion-matrices.png
+├── image-1.png
+├── image-2.png
+├── image-3.png
+├── image.png
+├── requirements.txt
+├── star_classification.csv
+├── star_classification_models.pkl
+├── test_data.csv
+└── test_scaled.csv
+```
+
 # Models used:
 
 ## Running the notebook
