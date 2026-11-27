@@ -55,7 +55,7 @@ The assignment lists five classifiers by name, although one line refers to “6 
 | Gaussian Naive Bayes | 0.7124 | 0.9280 | 0.7760 | 0.6314 | 0.5922 | 0.4839 |
 | Random Forest | 0.9806 | 0.9957 | 0.9803 | 0.9748 | 0.9774 | 0.9655 |
 
-![alt text](readme_images/confusion-matrices.png)
+![alt text](confusion-matrices.png)
 
 ## Model configuration
 
@@ -67,8 +67,8 @@ The assignment lists five classifiers by name, although one line refers to “6 
 | Naive Bayes | Gaussian Naive Bayes. |
 | Random Forest (Ensemble) | 200 trees; entropy criterion; random state 42. |
 
-![alt text](readme_images/image-2.png)
-![alt text](readme_images/image-3.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
 
 ## Observation about model performance
 
