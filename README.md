@@ -13,10 +13,13 @@ This project compares five classification methods for assigning each observation
 | Class column | GALAXY, STAR, QSO |
 | Identifier fields removed | 6 |
 | Features remaining | 11 numeric features |
-| Missing values | None |
+| Missing values | None  - no strategy was needed to handle missing values as there were none|
 | Duplicate rows | None |
 | Train-test split | Stratified 80:20 |
 | Random state | 42 |
+| Categorical features |  No categorical features exist |
+| Feature scaling - fit on train only | StandardScaler is fit on the training split only |
+| Dropped identifier columns | obj_ID, run_ID, rerun_ID, cam_col, field_ID, and fiber_ID |
 
 The dataset  contains 100,000 observations of space taken by the Sloan Digital Sky Survey (SDSS). Each observation is noted  by 17 feature columns and a class column that  identifies it to be either a star (21594),or galaxy (59445) nor quasar (18961), there are no missing values or duplicate rows, 11 features remain post removal of 6 identifier fields.
 
